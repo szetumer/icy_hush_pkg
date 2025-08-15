@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "icy_hush"
+version = "0.1.0"
+description = "using github while encrypting files."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+authors = [{name = "Samuel Zetumer"}]
+dependencies = ["click >= 8.2.1"]
+
+[project.scripts]
+icy_hush = "icy_hush.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
